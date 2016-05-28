@@ -103,20 +103,20 @@ Plays an .ogg or .wav file as a sound effect. For more information see Spring.Pl
 Removes the image with the specified ID. This is instantaneous; if you want a fade out animation, use `ModifyImage` with an animation that has `endAlpha = 0` and `removeTargetOnDone = true`.
 * __id__ (string): Identifier for the image to remove.
 
-## SetPortrait
+### SetPortrait
 Sets the portrait beside the text box.
 * __file__ (string): Image file to use as portrait.
 
-## SetVars
+### SetVars
 Sets one or more vars. Args is a table of key-value pairs to set, e.g. `{dogName = "Fido", dogAge = 3}'
 
-## ShakeScreen
+### ShakeScreen
 Shakes the screen for an "earthquake" effect. The effect starts at full strength and weakens to 20% of peak at the end of `time`. Technically an animation applied to the background. 
 * time (number): Time the animation lasts, in seconds.
 * _strengthX_ (number): Maximum offset of image on x-axis, in pixels.
 * _strengthY_ (number): Maximum offset of image on y-axis, in pixels.
 
-## StopMusic
+### StopMusic
 Stops the current music.
 * _continue_ (boolean): If true, Zero-K music player will attempt to play a new random track after this is called. Defaults to false.
 
