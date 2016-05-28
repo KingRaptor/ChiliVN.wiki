@@ -61,7 +61,7 @@ Adds text to the text box.
 * _setPortrait_ (boolean): If false, don't change current side portrait.
 
 ### ClearText
-Removes all the text in the text box.
+Removes all the text in the text box. Also removes the name label and portrait.
 
 ### ChoiceDialog
 Makes a popup box with one or more buttons. The player has to click one of the buttons to make a choice.
@@ -113,7 +113,7 @@ Sets the portrait beside the text box.
 * __file__ (string): Image file to use as portrait.
 
 ### SetVars
-Sets one or more vars. Args is a table of key-value pairs to set, e.g. `{dogName = "Fido", dogAge = 3}'
+Sets one or more vars. Args is a table of key-value pairs to set, e.g. `{dogName = "Fido", dogAge = 3}`
 
 ### ShakeScreen
 Shakes the screen for an "earthquake" effect. The effect starts at full strength and weakens to 20% of peak at the end of `time`. Technically an animation applied to the background. 
