@@ -68,6 +68,10 @@ Args are a list of tables with the following key-value pairs:
 * text (string): The text on the button.
 * action (function): What happens when the button is pressed. This can be used to set variables, or jump to a different part of the script, etc.
 
+### CustomAction
+Calls a custom function provided by the script.
+* __func__ (function)
+
 ### Exit
 Shuts down the VN widget till next Spring run.
 
