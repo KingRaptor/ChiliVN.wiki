@@ -1,1 +1,2 @@
-Welcome to the ChiliVN wiki!
+## Quick links
+* [[Actions]]
