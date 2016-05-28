@@ -58,6 +58,7 @@ Adds text to the text box.
 * _instant_ (boolean): If true, writes all the text at once instead of using the "typewriter" animation.
 * _append_ (boolean): If true, append to the text already in the text box.
 * _noLog_ (boolean): If true, don't add this to the text log.
+* _setPortrait_ (boolean): If false, don't change current side portrait.
 
 ### ClearText
 Removes all the text in the text box.
