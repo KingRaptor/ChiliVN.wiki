@@ -31,7 +31,7 @@ img.y = 768
 
 ## Actions
 ### Common args
-* _wait_ (boolean): If true, certain actions that normally auto-advance to the next script line will not do so. Default true for AddText.
+* _wait_ (boolean or float): If not false/nil, certain actions that normally auto-advance to the next script line will not do so. Number args wait for the specified number of seconds. Default true for AddText.
 
 ### AddBackground
 Adds a background image that fills the window.
@@ -60,6 +60,25 @@ Adds text to the text box.
 * _noLog_ (boolean): If true, don't add this to the text log.
 * _setPortrait_ (boolean): If false, don't change current side portrait.
 
+### AddTextAsImage
+Makes a text label that can be moved around and animated like an image.
+* id (string): Identifier for this image, for when we want to modify it later.
+* _defID_ (string): Image definition ID. Image definitions can be created in a separate file and loaded with the rest of the story, which is recommended to pre-set image properties such as file, dimensions and anchor.
+* text (string)
+* x (number, string)
+* y (number, string)
+* _height_ (number)
+* _width_ (number)
+* _align_ ("left", "right" or "center")
+* _size_ (number)
+* _color_ (number{4})
+* _shadow_ (boolean)
+* _anchor_ (table)
+* _animation_ (table)
+
+### ClearNVL
+Removes all text from the NVL window.
+
 ### ClearText
 Removes all the text in the text box. Also removes the name label and portrait.
 
@@ -74,7 +93,7 @@ Calls a custom function provided by the script.
 * __func__ (function)
 
 ### Exit
-Shuts down the VN widget till next Spring run.
+Unloads the currently loaded VN story and hides the window.
 
 ### JumpScript
 Jumps to another portion of script.
@@ -111,6 +130,11 @@ Removes the image with the specified ID. This is instantaneous; if you want a fa
 ### SetPortrait
 Sets the portrait beside the text box.
 * __file__ (string): Image file to use as portrait.
+
+### SetNVLMode
+Enables or disables NVL mode. NVL mode presents multiple lines on the screen at a time, in a window that takes up the whole screen. Use `ClearNVL` to clear the screen of text.
+* __mode__ (boolean)
+* _force_ (boolean): If false (default), don't change mode if we're already in the desired mode.
 
 ### SetVars
 Sets one or more vars. Args is a table of key-value pairs to set, e.g. `{dogName = "Fido", dogAge = 3}`
